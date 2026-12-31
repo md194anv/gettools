@@ -1,0 +1,200 @@
+{"id":6206,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"what about my Mirae bank loan"}
+{"id":10478,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"please meri stock history is saal"}
+{"id":12739,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"buys of HDFC Bank"}
+{"id":8966,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"do I own Tata Motors"}
+{"id":7594,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"give me purchases in Quant ELSS"}
+{"id":3173,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"can you list my mf buys and sells this month"}
+{"id":9585,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"Do I own Infosys?"}
+{"id":3013,"style":"clean","expected":"get_vehicles","got":"get_vehicles","pass":true,"text":"quick question - any challans on my vehicle"}
+{"id":6481,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"GMP of Nippon IPO?"}
+{"id":555,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"give me my TCS order history"}
+{"id":248,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"Do I own HDFC Bank?"}
+{"id":2352,"style":"clean","expected":"get_summary_by_type","got":"get_bank_summary","pass":false,"text":"I want to see total bank value"}
+{"id":4487,"style":"clean","expected":"get_ipo_applications","got":"get_ipo_applications","pass":true,"text":"maine kaun se IPO apply kiye batao"}
+{"id":6486,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"my SBI trades please"}
+{"id":13237,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"Transactions in my ICICI Multi-Asset fund?"}
+{"id":5012,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"I want to show my Parag Parikh Flexi Cap funds"}
+{"id":9107,"style":"clean","expected":"mf_capital_gains","got":"mf_capital_gains","pass":true,"text":"give me capital gains on my Quant ELSS"}
+{"id":13321,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"How much am I invested in metals?"}
+{"id":626,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"I want to know what etf activity did I have last 3 years"}
+{"id":8741,"style":"clean","expected":"get_summary_by_type","got":"get_summary_by_type","pass":true,"text":"tell me, how much is my stocks worth"}
+{"id":4280,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"I want to show my Mirae Asset Flexi Cap funds"}
+{"id":993,"style":"clean","expected":"bank_overview_transactions","got":"bank_overview_transactions","pass":true,"text":"could you show my travel expenses"}
+{"id":1754,"style":"clean","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"what about performance of my ICICI Multi-Asset"}
+{"id":3718,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show me my TCS buy history"}
+{"id":11410,"style":"clean","expected":"get_summary_by_type","got":"mf_holdings_detail","pass":false,"text":"Am I in profit on my ETFs?"}
+{"id":2551,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"I want to know do I hold Kotak Large & Midcap"}
+{"id":2175,"style":"clean","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"bank activity batao pichhle mahine"}
+{"id":10161,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what about my Reliance buy history"}
+{"id":8711,"style":"clean","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"give me performance of my Nippon Small Cap"}
+{"id":7802,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"Is FMCG a large part of my portfolio?"}
+{"id":9442,"style":"clean","expected":"get_ipo_list","got":"get_ipo_list","pass":true,"text":"I want to see today's IPOs"}
+{"id":13810,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"my Quant bank loan please"}
+{"id":5357,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"what about number of Tata Motors shares I hold"}
+{"id":8938,"style":"clean","expected":"get_holdings","got":"get_summary_by_type","pass":false,"text":"what about all my mutual funds please"}
+{"id":3470,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"give me my Tata Motors order history"}
+{"id":2512,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"Show my infrastructure funds?"}
+{"id":1618,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"I want to list all my stocks"}
+{"id":13899,"style":"clean","expected":"mf_sip_analysis","got":"mf_sip_analysis","pass":true,"text":"my Quant ELSS SIP return"}
+{"id":8571,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"Display my shares?"}
+{"id":10109,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"can you display my MF"}
+{"id":591,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"my Mirae bank loan"}
+{"id":11505,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"what about details of my SBI loan"}
+{"id":7188,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"give me dates for SBI IPO"}
+{"id":13141,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"My loan from Axis?"}
+{"id":12456,"style":"clean","expected":"get_ipo_applications","got":"get_ipo_applications","pass":true,"text":"did my IPO get allotted please"}
+{"id":4037,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"Price band for Mirae IPO?"}
+{"id":2558,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"mujhe meri mutual fund list dikhao"}
+{"id":3570,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what about my SBI trades"}
+{"id":9507,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"quick question - am I overexposed to FMCG"}
+{"id":190,"style":"clean","expected":"get_ipo_applications","got":"get_ipo_applications","pass":true,"text":"mera IPO allot hua kya zara"}
+{"id":435,"style":"clean","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"show bank transactions today please"}
+{"id":266,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"My sector allocation?"}
+{"id":6323,"style":"clean","expected":"get_holdings","got":"mf_holdings_detail","pass":false,"text":"tell me, is my SBI in profit"}
+{"id":3290,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"price band of Kotak IPO please"}
+{"id":5148,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"purchases in ICICI Multi-Asset please"}
+{"id":263,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"My Quant Small Cap holdings?"}
+{"id":10927,"style":"clean","expected":"mf_forecast","got":"mf_forecast","pass":true,"text":"Project my portfolio 10 years ahead?"}
+{"id":5083,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show my stock transactions last 6 months"}
+{"id":13250,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"please display my exchange traded funds"}
+{"id":4065,"style":"clean","expected":"get_vehicles","got":"get_vehicles","pass":true,"text":"zara mere vehicles dikhao"}
+{"id":5755,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"give me details of Nippon IPO"}
+{"id":1175,"style":"clean","expected":"mf_rebalancing","got":"mf_rebalancing","pass":true,"text":"I want to know is my allocation off"}
+{"id":5325,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"tell me, how is my Tata Motors doing"}
+{"id":5802,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"mujhe mere mf transactions dikhao pichhle mahine"}
+{"id":13806,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what about redemptions from ICICI Multi-Asset"}
+{"id":9161,"style":"clean","expected":"mf_forecast","got":"mf_forecast","pass":true,"text":"Project my portfolio 5 years ahead?"}
+{"id":13483,"style":"clean","expected":"mf_capital_gains","got":"mf_capital_gains","pass":true,"text":"mujhe funds pe kitna tax lagega"}
+{"id":12110,"style":"clean","expected":"get_holdings","got":"get_sector_allocation","pass":false,"text":"I want to see my FMCG holdings"}
+{"id":6489,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"quick question - do I still own Reliance"}
+{"id":6031,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"My pharma exposure?"}
+{"id":6519,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"zara meri etf history last 6 months mein"}
+{"id":3118,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"please show my stock transactions this financial year"}
+{"id":11391,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"My SBI bank loan?"}
+{"id":12157,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"meri etf history is saal dikhao"}
+{"id":12354,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"tell me, how much am I invested in auto"}
+{"id":6527,"style":"clean","expected":"mf_recommendations","got":"get_summary_by_type","pass":false,"text":"good funds in my categories please"}
+{"id":8944,"style":"clean","expected":"get_holdings","got":"mf_holdings_detail","pass":false,"text":"what about my HDFC Mid Cap holdings"}
+{"id":13618,"style":"clean","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"give me return on my ICICI Multi-Asset fund"}
+{"id":7696,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"give me purchases in Axis Silver Fund"}
+{"id":11802,"style":"clean","expected":"mf_capital_gains","got":"mf_capital_gains","pass":true,"text":"I want to see capital gains on my Nippon Small Cap"}
+{"id":13324,"style":"clean","expected":"get_summary_by_type","got":"get_summary_by_type","pass":true,"text":"meri net worth kitni hai please"}
+{"id":6930,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"what about average price of my Infosys"}
+{"id":11010,"style":"clean","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"Quant Small Cap fund up hai ya down dikhao"}
+{"id":3198,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"zara meri stock history aaj"}
+{"id":3445,"style":"clean","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"listing date of HDFC IPO"}
+{"id":2799,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"tell me, how much am I invested in infrastructure"}
+{"id":3270,"style":"clean","expected":"get_ipo_list","got":"get_ipo_list","pass":true,"text":"current open IPOs"}
+{"id":1307,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show my etf transactions last 6 months"}
+{"id":12683,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"mere etf transactions dikhao aaj dikhao"}
+{"id":9165,"style":"clean","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"what about my Nippon credit card"}
+{"id":13533,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"I want to show my Reliance holding"}
+{"id":13485,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"Do I hold Quant ELSS?"}
+{"id":7549,"style":"clean","expected":"equity_analyze","got":"equity_analyze","pass":true,"text":"I want to diagnose my equity holdings"}
+{"id":6726,"style":"clean","expected":"bank_overview_transactions","got":"bank_overview_transactions","pass":true,"text":"Show my food expenses?"}
+{"id":6086,"style":"clean","expected":"get_holdings","got":"get_holdings","pass":true,"text":"how is my Infosys doing"}
+{"id":11499,"style":"clean","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"how much metals exposure do I have"}
+{"id":11646,"style":"clean","expected":"mf_forecast","got":"mf_forecast","pass":true,"text":"what about future value of my investments in 5 years"}
+{"id":11379,"style":"clean","expected":"get_summary_by_type","got":"get_bank_summary","pass":false,"text":"show me total bank value"}
+{"id":709,"style":"clean","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what about my Mirae Asset Flexi Cap purchases"}
+{"id":13436,"style":"clean","expected":"get_family_holdings","got":"get_family_holdings","pass":true,"text":"show me my family's etf"}
+{"id":10583,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"purhases in nipon"}
+{"id":6373,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"is my parag parikh fund up or down"}
+{"id":2908,"style":"noisy","expected":"bank_overview_transactions","got":"bank_overview_transactions","pass":true,"text":"show my travel expenses plz"}
+{"id":13865,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"can u show my etf transactions this year"}
+{"id":419,"style":"noisy","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"allotment date for mirae ipo"}
+{"id":14385,"style":"noisy","expected":"mf_capital_gains","got":"mf_holdings_detail","pass":false,"text":"tax on selling my icici please"}
+{"id":10427,"style":"noisy","expected":"get_bank_transactions","got":"bank_transactions,bank_transactions","pass":false,"text":"zara bank activity bta do aaj"}
+{"id":1339,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"list my mf buys and sells last year"}
+{"id":6923,"style":"noisy","expected":"get_summary_by_type","got":"get_summary_by_type","pass":true,"text":"cud u give me my portfolo smmary"}
+{"id":2263,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"mere etf transactns dikhao last 6 months mein zara"}
+{"id":10935,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"list my bank buys n sels this financial year"}
+{"id":5647,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"ktak funs in my portfolo"}
+{"id":14323,"style":"noisy","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"show allotment date for mirae ipo"}
+{"id":4005,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"cud u list all my funds"}
+{"id":2658,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"quck qustion - is my kotak large fund up or down"}
+{"id":12346,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show my quant elss purchases"}
+{"id":1153,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"give me mf transactn history this month"}
+{"id":4839,"style":"noisy","expected":"get_summary_by_type","got":"get_summary_by_type","pass":true,"text":"what abt my net worth today"}
+{"id":14026,"style":"noisy","expected":"get_summary_by_type","got":"get_bank_summary","pass":false,"text":"tell me hw much is my bank worth"}
+{"id":549,"style":"noisy","expected":"mf_forecast","got":"mf_forecast","pass":true,"text":"giv me my corpus after 10 years"}
+{"id":3838,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"am i concentrated in any setor"}
+{"id":3547,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"is my kotak large fund up or down"}
+{"id":1716,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show me etf transaction hisory this year"}
+{"id":1574,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"my sbi funds"}
+{"id":11952,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"do i hold nippon small"}
+{"id":13341,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"give me icici funds in my portfolo"}
+{"id":3950,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"show my funds with returns"}
+{"id":9553,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"tell me hw is my axis fund performing"}
+{"id":9842,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"list my bank buys n sels last 3 yeas please"}
+{"id":3922,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"cud u list my mf buys and sells last monh"}
+{"id":8101,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"wat abt my exposure to the metals sector"}
+{"id":5747,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"mera hdfc mid fund kaisa chal raha hai bta do"}
+{"id":10893,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"mere etf holdins baao dikao"}
+{"id":10005,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"giv me my icici fuds"}
+{"id":7764,"style":"noisy","expected":"get_credit_accounts","got":"get_credit_accounts","pass":true,"text":"give me my hdfc credt card"}
+{"id":8587,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"my tcs holding"}
+{"id":1711,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"hw much am i invested in technology"}
+{"id":10705,"style":"noisy","expected":"get_family_dashboard","got":"get_family_dashboard","pass":true,"text":"how is my famly dong"}
+{"id":3517,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show me my etf transactns today"}
+{"id":4467,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what about redemptins from hdfc mid"}
+{"id":10578,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"do i have pharma in my portfolo"}
+{"id":5492,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"my shaes holdins"}
+{"id":10566,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"could u show bank transactns this month"}
+{"id":8337,"style":"noisy","expected":"get_family_dashboard","got":"get_family_dashboard","pass":true,"text":"family net worth"}
+{"id":8664,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"transactions in my kotk fund please"}
+{"id":2494,"style":"noisy","expected":"get_marketcap_allocation","got":"get_marketcap_allocation","pass":true,"text":"show market cap allocaton"}
+{"id":11169,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"plz show my kotak funds"}
+{"id":10221,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show my mf transactns last year plz"}
+{"id":10084,"style":"noisy","expected":"get_holdings","got":"get_sector_allocation","pass":false,"text":"my phama holdings plz"}
+{"id":14231,"style":"noisy","expected":"mf_capital_gains","got":"mf_capital_gains","pass":true,"text":"show me capital gains on my hdfc mid"}
+{"id":8260,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"show my etfs plz"}
+{"id":3531,"style":"noisy","expected":"mf_capital_gains","got":"mf_capital_gains","pass":true,"text":"giv me tax on selling my hdfc gold"}
+{"id":13508,"style":"noisy","expected":"mf_overlap","got":"mf_overlap","pass":true,"text":"mere funds overlap karte hai kya bta do"}
+{"id":11594,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"recent dbits please"}
+{"id":1709,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"how is my reliance doing"}
+{"id":841,"style":"noisy","expected":"mf_overlap","got":"mf_overlap","pass":true,"text":"shared stocks across my funds"}
+{"id":13209,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"what abt stock transaction hisory last 3 years"}
+{"id":920,"style":"noisy","expected":"mf_recommendations","got":"get_mf_holdings_detail","pass":false,"text":"good fnds in my categories please"}
+{"id":4140,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"tell me is fmcg a large part of my prtfolio"}
+{"id":5104,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"give me perfomance of my quant"}
+{"id":1907,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"giv me quant funs in my portfolo"}
+{"id":1369,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"bank transactn history last month"}
+{"id":4554,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"mujhe mere quant small ka return kitne hai"}
+{"id":13319,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"please bank activity bta do aaj"}
+{"id":10359,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"giv me a list of my mutal funds"}
+{"id":10162,"style":"noisy","expected":"get_summary_by_type","got":"get_summary_by_type","pass":true,"text":"show my net worth this year"}
+{"id":12790,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"meri etf kya hai plz"}
+{"id":4896,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"my mf transactions last 3 years"}
+{"id":2892,"style":"noisy","expected":"get_family_holdings","got":"get_family_holdings","pass":true,"text":"wat abt family mutal funds"}
+{"id":9567,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"etf activity batao pihhle mahne bta do"}
+{"id":12021,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"wat about stock transactn history today"}
+{"id":1993,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"kaun kaun si mutual fund hai mere paas plz"}
+{"id":11057,"style":"noisy","expected":"get_ipo_details","got":"get_ipo_details","pass":true,"text":"subcription status of icci ipo plz"}
+{"id":72,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"mere etf transactns dikhao pichhle mahine zara"}
+{"id":89,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"bank transactn histry this financial year"}
+{"id":4765,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"mere paas kitni etf hai bta do"}
+{"id":3936,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"show my mtals funds"}
+{"id":17,"style":"noisy","expected":"get_sector_allocation","got":"get_sector_allocation","pass":true,"text":"my energy exposue"}
+{"id":10180,"style":"noisy","expected":"mf_capital_gains","got":"get_holdings","pass":false,"text":"what abt tax on selling my nipon"}
+{"id":13115,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"giv me my itc buy hisory"}
+{"id":8130,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"etf transactn history last 3 years"}
+{"id":14040,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"my stck transactns this financial year"}
+{"id":94,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"tell me do i hold any quant fuds"}
+{"id":5314,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"mere mf transactns dikao is saal dikhao"}
+{"id":8218,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"find quant in my portfolo"}
+{"id":10597,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"display my exchange trded funds plz"}
+{"id":4132,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"nippon funds in my portfolo"}
+{"id":10452,"style":"noisy","expected":"mf_holdings_detail","got":"mf_holdings_detail","pass":true,"text":"nippon small fund up hai ya down zara"}
+{"id":5390,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"plz show my paag funds"}
+{"id":11954,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"meri saari etf dikao plz"}
+{"id":5155,"style":"noisy","expected":"mf_overlap","got":"mf_overlap","pass":true,"text":"wat about fund overlap anlysis"}
+{"id":7647,"style":"noisy","expected":"get_bank_transactions","got":"get_bank_transactions","pass":true,"text":"show bank transactns last month"}
+{"id":6829,"style":"noisy","expected":"get_monthly_portfolio_history","got":"get_monthly_portfolio_history","pass":true,"text":"my portfolio histoy plz"}
+{"id":7482,"style":"noisy","expected":"mf_trend","got":"mf_trend","pass":true,"text":"show my maximum drawdown"}
+{"id":1303,"style":"noisy","expected":"get_holdings","got":"get_holdings","pass":true,"text":"i want to show my quant funds"}
+{"id":1465,"style":"noisy","expected":"get_holdings","got":"get_sector_allocation","pass":false,"text":"my fmcg holdins please"}
+{"id":5810,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"giv me sells of wipro"}
+{"id":10620,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"show me stock transactn history today"}
+{"id":1140,"style":"noisy","expected":"get_transactions","got":"get_transactions","pass":true,"text":"giv me my mf transactns last year"}
+{"id":12217,"style":"noisy","expected":"get_family_fip_details","got":"get_family_fip_details","pass":true,"text":"per meber breakdwn"}

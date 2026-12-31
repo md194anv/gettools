@@ -1,0 +1,28 @@
+=== LLM TOOL-SELECTION ACCURACY (no DB, pure intent->tool) ===
+clean : 92/100  (92.0%)
+noisy : 93/100  (93.0%)
+total : 185/200
+
+=== MISSES BY EXPECTED TOOL ===
+  get_holdings: 6
+  get_summary_by_type: 4
+  mf_recommendations: 2
+  mf_capital_gains: 2
+  get_bank_transactions: 1
+
+=== ALL MISSES ===
+[clean] expected get_summary_by_type, got get_bank_summary :: "I want to see total bank value"
+[clean] expected get_summary_by_type, got mf_holdings_detail :: "Am I in profit on my ETFs?"
+[clean] expected get_holdings, got get_summary_by_type :: "what about all my mutual funds please"
+[clean] expected get_holdings, got mf_holdings_detail :: "tell me, is my SBI in profit"
+[clean] expected get_holdings, got get_sector_allocation :: "I want to see my FMCG holdings"
+[clean] expected mf_recommendations, got get_summary_by_type :: "good funds in my categories please"
+[clean] expected get_holdings, got mf_holdings_detail :: "what about my HDFC Mid Cap holdings"
+[clean] expected get_summary_by_type, got get_bank_summary :: "show me total bank value"
+[noisy] expected mf_capital_gains, got mf_holdings_detail :: "tax on selling my icici please"
+[noisy] expected get_bank_transactions, got bank_transactions,bank_transactions :: "zara bank activity bta do aaj"
+[noisy] expected get_summary_by_type, got get_bank_summary :: "tell me hw much is my bank worth"
+[noisy] expected get_holdings, got get_sector_allocation :: "my phama holdings plz"
+[noisy] expected mf_recommendations, got get_mf_holdings_detail :: "good fnds in my categories please"
+[noisy] expected mf_capital_gains, got get_holdings :: "what abt tax on selling my nipon"
+[noisy] expected get_holdings, got get_sector_allocation :: "my fmcg holdins please"
