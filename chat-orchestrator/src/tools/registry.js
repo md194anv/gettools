@@ -11,7 +11,11 @@
  *
  * Mirrors TOOL_REGISTRY.md. Add tools by adding entries here.
  */
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import nodePath from 'node:path';
 import { T } from '../db/mssql.js';
+import { createRetriever } from './retrieval.js';
 
 // Canonical type tokens the DB SPs expect (lowercase). Different SPs accept
 // different subsets — see per-tool enums below.
@@ -596,27 +600,62 @@ export const TOOLS = [
 const BY_NAME = new Map(TOOLS.map((t) => [t.name, t]));
 export const getTool = (name) => BY_NAME.get(name);
 
-// ── Tool retrieval — pick only the relevant tools per question ────────────────
+// ── Tool retrieval — hybrid shortlist before the LLM call ────────────────────
 // Sending all 41 tool schemas every request is the main latency cost (prefill).
-// A cheap keyword match narrows to the likely-relevant subset before the LLM call,
-// shrinking the prompt ~3x. A core set is always included so nothing common is lost.
-const STOP = new Set(['the', 'my', 'me', 'is', 'are', 'do', 'does', 'what', 'how', 'show',
-  'give', 'tell', 'can', 'you', 'please', 'want', 'see', 'about', 'and', 'for', 'all',
-  'any', 'have', 'has', 'get', 'list', 'much', 'many', 'this', 'that', 'with', 'from',
-  'plz', 'kitna', 'kitne', 'batao', 'dikhao', 'mera', 'meri', 'mere', 'hai', 'ka', 'ki']);
+// The hybrid retriever narrows to ~5 likely tools (BM25 tool docs + a weighted
+// vote over the labeled example questions + phrase aliases), shrinking the tool
+// schema payload ~2.6x while raising held-out recall vs the old keyword filter.
 const CORE = ['get_summary_by_type', 'get_holdings', 'get_transactions', 'mf_holdings_detail',
   'get_sector_allocation', 'get_bank_summary', 'get_credit_score'];
 
-/** Return the subset of tool names relevant to a message (+ core fallback). */
-export function selectToolNames(message, k = 14) {
-  const words = (message.toLowerCase().match(/[a-z]+/g) || []).filter((w) => w.length > 2 && !STOP.has(w));
-  const scored = TOOLS.map((t) => {
-    const hay = (t.name + ' ' + t.description).toLowerCase();
-    let s = 0; for (const w of words) if (hay.includes(w)) s++;
-    return { name: t.name, s };
-  }).sort((a, b) => b.s - a.s);
-  const top = scored.filter((t) => t.s > 0).slice(0, k).map((t) => t.name);
-  return [...new Set([...top, ...CORE])];
+// The hybrid retriever (./retrieval.js) fuses BM25 over tool descriptions,
+// BM25 over the ~14k labeled example questions (weighted vote) and curated
+// phrase aliases. It is built lazily so merely importing the registry for
+// schema conversion does not read/index the JSONL.
+let _retriever = null;
+function getRetriever() {
+  if (_retriever) return _retriever;
+  let examples = [];
+  try {
+    const here = nodePath.dirname(fileURLToPath(import.meta.url)); // .../src/tools
+    const file = nodePath.join(here, '..', '..', 'training', 'output', 'questions.jsonl');
+    const lines = readFileSync(file, 'utf8').split(/\r?\n/);
+    for (const line of lines) {
+      if (!line.trim()) continue;
+      try {
+        const r = JSON.parse(line);
+        if (r && r.text && r.tool) examples.push({ text: r.text, tool: r.tool });
+      } catch { /* skip malformed line */ }
+    }
+  } catch { /* examples are optional: tool-doc BM25 + aliases still work */ }
+  _retriever = createRetriever({
+    tools: TOOLS.map((t) => ({ name: t.name, description: t.description })),
+    examples,
+  });
+  return _retriever;
+}
+
+/** Full hybrid ranking for a message: { ranked, scores, noTool, vote, ... }. */
+export function rankTools(message) {
+  return getRetriever().rank(message);
+}
+
+/**
+ * Return up to k tool names relevant to a message. Backwards-compatible with
+ * the old keyword selector; the orchestrator calls this once per turn.
+ * The tuned default shortlist is 5 tools (held-out hit@5 ≈ 0.99).
+ */
+export function selectToolNames(message, k = 5) {
+  // Ops knob: TOOL_SHORTLIST_K overrides the shortlist size without a code change.
+  const envK = Number(process.env.TOOL_SHORTLIST_K);
+  const limit = Number.isFinite(envK) && envK > 0 ? Math.min(Math.floor(envK), TOOLS.length) : k;
+  if (!String(message ?? '').trim()) {
+    return CORE.filter((n) => BY_NAME.has(n)).slice(0, limit);
+  }
+  const { ranked } = getRetriever().rank(message);
+  const names = ranked.slice(0, limit);
+  if (names.length === 0) return CORE.filter((n) => BY_NAME.has(n)).slice(0, limit);
+  return names;
 }
 
 /** Convert registry to Anthropic tool-use schema (optionally a named subset). */

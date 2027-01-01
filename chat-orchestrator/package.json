@@ -8,7 +8,8 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "test:db": "node scripts/test-db.js",
-    "test:chat": "node scripts/test-chat.js"
+    "test:chat": "node scripts/test-chat.js",
+    "eval:retrieval": "node scripts/eval_retrieval.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",

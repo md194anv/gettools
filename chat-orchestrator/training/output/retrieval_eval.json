@@ -1,0 +1,42 @@
+{
+  "generated": "2027-01-01T04:47:20.361Z",
+  "tools": 41,
+  "questions": 14416,
+  "train": 11533,
+  "test": 2883,
+  "toolTest": 2562,
+  "intentTest": 321,
+  "baseline_keyword_core": {
+    "hit_any_in_list": 0.9707,
+    "avg_tools": 11.39,
+    "avg_schema_chars": 2433
+  },
+  "hybrid_rrf_top5": {
+    "hit_at_1": 0.7034,
+    "hit_at_3": 0.9871,
+    "hit_at_5": 0.9945,
+    "hit_at_8": 0.9961,
+    "mrr": 0.8401,
+    "avg_tools": 5,
+    "avg_schema_chars": 914
+  },
+  "no_tool_intent": {
+    "rows": 321,
+    "flagged": 208,
+    "rate": 0.648
+  },
+  "top_misses": [
+    [
+      "get_holdings",
+      7
+    ],
+    [
+      "get_summary_by_type",
+      2
+    ],
+    [
+      "get_vehicles",
+      1
+    ]
+  ]
+}
